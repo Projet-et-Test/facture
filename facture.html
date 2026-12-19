@@ -1,0 +1,82 @@
+<html>
+
+<body>
+<center>
+<table border="2"  >
+<th colspan="5">FACTURE</th>
+<tr>
+
+<th>N°</th><th>NOM DE L'ARTICLE</th><th>PRIX</th><th>QUANTITE</th><th>TOTAL</th>
+</tr>
+<tr>
+<td id="a">1</td>
+<td><input type="text" id="a1"></td>
+<td><input type="text" id="b1"></td>
+<td><input type="text" id="c1"  Onblur="javascript:fac1()"></td>
+<td><input type="text" id="d1"disabled></td>
+</tr>
+<tr>
+<td id="a">2</td>
+<td><input type="text" id="a1"></td>
+<td><input type="text" id="b2"></td>
+<td><input type="text" id="c2"  Onblur="javascript:fac2()"></td>
+<td><input type="text" id="d2"disabled></td>
+</tr>
+
+<tr>
+<th colspan="4">TOTAL</th>
+<td><input type="text" id="t" disabled></td>
+</tr>
+</center>
+</table>
+<button onclick="javascript:fac()">calcul</button>
+</body
+<head>
+<title>sns</title>
+<script language="javascript">
+
+function fac1(){
+ var b1=document.getElementById('b1');
+ var c1=document.getElementById('c1');
+ var d1=document.getElementById('d1');
+d1.value=parseInt(b1.value)*parseInt(c1.value);
+}
+function fac2(){
+ var b2=document.getElementById('b2');
+ var c2=document.getElementById('c2');
+ var d2=document.getElementById('d2');
+d2.value=parseInt(b2.value)*parseInt(c2.value);
+}
+function fac(){
+ var to=document.getElementById('t');
+ var d1=document.getElementById('d1');
+ var d2=document.getElementById('d2');
+to.value=parseInt(d1.value)+parseInt(d2.value);
+}
+</script>
+<style>
+table{
+
+background: url('./img/services.jpg');
+text-align:center;
+border-radius:20px;
+}
+
+th{
+
+border-radius:20px;
+}
+td{
+
+border-radius:20px;
+
+}
+input{
+
+border-radius:20px;
+}
+body{
+background: url('./img/main4.jpg');
+}
+</head>
+</html>
